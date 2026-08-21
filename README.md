@@ -38,10 +38,11 @@ Abra o terminal e instale as dependências nas duas pastas do projeto:
 # Na pasta do backend:
 npm install
 ```
-
+```bash
 # Na pasta do frontend:
 npm install
-3. Configurando o Banco de Dados (Supabase)
+```
+### 3. Configurando o Banco de Dados (Supabase)
 O projeto utiliza uma instância local do Supabase via Docker. Para inicializá-la, abra o terminal na pasta do backend e rode:
 
 ```bash
@@ -49,7 +50,7 @@ npx supabase start
 ```
 Na primeira execução, o Docker baixará as imagens. Ao finalizar, o terminal exibirá as chaves de API locais (API URL, anon key e service_role key).
 
-4. Variáveis de Ambiente
+### 4. Variáveis de Ambiente
 Na pasta do backend, faça uma cópia do arquivo .env.example e renomeie-a para .env.
 
 Preencha o .env com os valores gerados no terminal pelo passo anterior:
@@ -60,7 +61,7 @@ SUPABASE_URL="sua_api_url_gerada_aqui"
 SUPABASE_KEY="sua_anon_key_gerada_aqui"
 SUPABASE_SECRET="sua_service_role_key_gerada_aqui"
 ```
-5. Iniciando a Aplicação
+### 5. Iniciando a Aplicação
 Com tudo configurado, inicie os servidores:
 
 Terminal 1 (Backend):
