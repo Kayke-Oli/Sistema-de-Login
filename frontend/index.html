@@ -1,0 +1,67 @@
+<body
+  style="font-family: Arial; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #f4f4f9;">
+
+  <!-- TELA 1: INÍCIO -->
+  <div id="tela-inicio" style="text-align: center;">
+    <h2>Bem-vindo ao Sistema</h2>
+    <div style="display: flex; gap: 10px; justify-content: center;">
+      <button id="btn-ir-login">Entrar</button>
+      <button id="btn-ir-registro">Criar Conta</button>
+    </div>
+  </div>
+
+  <!-- TELA 2: LOGIN -->
+  <div id="tela-login" style="display: none; text-align: center; width: 300px;">
+    <h2>Entrar</h2>
+    <input type="email" id="login-email" placeholder="E-mail" style="width: 100%; margin-bottom: 10px;" />
+    <input type="password" id="login-senha" placeholder="Senha" style="width: 100%; margin-bottom: 10px;" />
+    <button id="btn-logar" style="width: 100%; margin-bottom: 10px;">Acessar</button>
+    <button id="btn-voltar-login"
+      style="width: 100%; background: #9e9e9e; color: white; border: none; padding: 10px;">Voltar</button>
+    <p id="msg-login" style="margin-top: 10px;"></p>
+  </div>
+
+  <!-- TELA 3: REGISTRO -->
+  <div id="tela-registro" style="display: none; text-align: center; width: 300px;">
+    <h2>Criar Conta</h2>
+    <input type="text" id="reg-nome" placeholder="Seu Nome" style="width: 100%; margin-bottom: 10px;" />
+    <input type="email" id="reg-email" placeholder="E-mail" style="width: 100%; margin-bottom: 10px;" />
+    <input type="password" id="reg-senha" placeholder="Senha" style="width: 100%; margin-bottom: 10px;" />
+    <input type="password" id="reg-senha-conf" placeholder="Confirme a sua Senha"
+      style="width: 100%; margin-bottom: 10px;" />
+    <button id="btn-registrar" style="width: 100%; margin-bottom: 10px;">Registrar</button>
+    <button id="btn-voltar-registro"
+      style="width: 100%; background: #9e9e9e; color: white; border: none; padding: 10px;">Voltar</button>
+    <p id="msg-registro" style="margin-top: 10px;"></p>
+  </div>
+
+  <!-- TELA 4: PAINEL DO USUÁRIO -->
+  <div id="tela-painel"
+    style="display: none; text-align: center; width: 300px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+    <h2>Bem-vindo!</h2>
+    <p><strong>Nome:</strong> <span id="perfil-nome"></span></p>
+    <p><strong>E-mail:</strong> <span id="perfil-email"></span></p>
+    <p><strong>Senha:</strong> <span id="perfil-senha"></span></p>
+
+    <button id="btn-editar" style="width: 100%; margin-bottom: 10px;">Editar E-mail e Senha</button>
+    <button id="btn-sair"
+      style="width: 100%; background: #f44336; color: white; border: none; padding: 10px;">Sair</button>
+  </div>
+
+  <!-- TELA 5: EDIÇÃO DE DADOS -->
+  <div id="tela-edicao"
+    style="display: none; text-align: center; width: 300px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+    <h2>Editar Acesso</h2>
+    <input type="email" id="edit-email" placeholder="Novo E-mail" style="width: 100%; margin-bottom: 10px;" />
+    <input type="password" id="edit-senha" placeholder="Nova Senha" style="width: 100%; margin-bottom: 10px;" />
+
+    <button id="btn-salvar"
+      style="width: 100%; margin-bottom: 10px; background: #4CAF50; color: white; border: none; padding: 10px;">Salvar</button>
+    <button id="btn-voltar-edicao"
+      style="width: 100%; background: #9e9e9e; color: white; border: none; padding: 10px;">Voltar</button>
+
+    <p id="msg-edicao" style="margin-top: 10px;"></p>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
